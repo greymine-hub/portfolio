@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/main.tsx"],"version":"5.9.3"}
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/appshell.tsx","./src/components/resumesections.tsx","./src/components/sectionheading.tsx","./src/context/themecontext.tsx","./src/data/resumedata.ts","./src/hooks/userevealonscroll.ts"],"version":"5.9.3"}

@@ -336,15 +336,19 @@ body.dark .btn-secondary {
 }
 
 .skills-grid {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 }
 
 .project-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 }
 
 .cards-row {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.languages-grid {
+  align-items: stretch;
 }
 
 .skill-card,
@@ -394,11 +398,7 @@ body.dark .btn-secondary {
 .info-card:hover .meta,
 .project-card:hover a {
   letter-spacing: 0.02em;
-  color: #111827;
-}
-
-body.dark .project-card:hover a {
-  color: #f8fafc;
+  color: var(--text);
 }
 
 .skill-card ul,
@@ -417,6 +417,20 @@ body.dark .project-card:hover a {
   position: relative;
   display: grid;
   gap: 14px;
+}
+
+.experience-projects {
+  margin-top: 10px;
+  padding-left: 8px;
+  border-left: 2px solid var(--border);
+}
+
+.experience-project {
+  margin-top: 10px;
+}
+
+.experience-project .meta {
+  margin-bottom: 6px;
 }
 
 .timeline::before {
