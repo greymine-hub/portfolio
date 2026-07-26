@@ -8,12 +8,13 @@ import type {
 
 export const heroContent = {
   eyebrow: "IT Specialist • Software Engineer",
-  headline: "Building reliable systems with modern technology.",
-  copy: "I design and deliver scalable IT solutions, automate operational workflows, and create user-friendly software that helps teams move faster.",
+  headline:
+    "Architecting scalable, intelligent digital platforms with modern frontend technology.",
+  copy: "I design and deliver high-performance web systems, automate workflows, and lead teams to build user-centric solutions across BFSI and hospitality domains.",
   actions: {
     projects: "#projects",
-    contact: "mailto:arnab.dey@email.com",
-    resume: "resume.pdf",
+    contact: "mailto:dev.deyarnab@email.com",
+    resume: "ARNAB_RESUME_v3_JAN26.pdf",
   },
   contacts: [
     { label: "dev.deyarnab@gmail.com", href: null },
@@ -32,7 +33,7 @@ export const aboutContent = {
   eyebrow: "About Me",
   title: "Professional focused on performance, security, and clean delivery.",
   paragraphs: [
-    "I am an IT professional with experience spanning infrastructure support, cloud operations, and software development. My work combines hands-on troubleshooting with a strong interest in building efficient, scalable systems and improving user experience.",
+    "Software Engineer & Frontend Architect with 7+ years of experience designing scalable digital platforms across BFSI and hospitality domains. I specialize in Angular and React ecosystems, system design, and intelligent automation that reduce resource dependency by 50%. Passionate about building products that enhance customer experience and streamline operations.",
     "I enjoy turning complex technical challenges into practical solutions, collaborating with cross-functional teams, and continuing to grow through modern tools, automation, and cloud-native practices.",
   ],
 };
@@ -40,20 +41,48 @@ export const aboutContent = {
 export const skillGroups: SkillGroup[] = [
   {
     title: "Front-End",
-    items: ["Angular", "JavaScript", "TypeScript"],
+    items: [
+      "Angular",
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "RxJs",
+      "NgRx",
+      "HTML",
+      "SCSS/SASS",
+      "CSS",
+    ],
   },
   {
     title: "Back-End",
-    items: ["Spring Boot", "Python", "PHP"],
+    items: ["Java", "Spring Boot", "Python", "Flask", "PHP", "CodeIgniter 3"],
   },
-  { title: "Databases", items: ["MySQL", "SQL"] },
+  {
+    title: "Databases",
+    items: ["Postgres", "MySQL", "SQL"],
+  },
+  {
+    title: "DevOps & Tools",
+    items: ["Git", "GitLab", "Bitbucket", "Jira"],
+  },
   {
     title: "Leadership & Architecture",
     items: ["UI Architecture", "Team Leadership", "System Design"],
   },
   {
+    title: "Core Competencies",
+    items: ["Data Structures", "AI-driven Automation"],
+  },
+  {
     title: "Domain Expertise",
-    items: ["BFSI", "Banking", "Financial Services", "Insurance"],
+    items: [
+      "BFSI",
+      "Banking",
+      "Financial Services",
+      "Insurance",
+      "Hospitality",
+      "E-commerce",
+    ],
   },
 ];
 
@@ -140,29 +169,61 @@ export const languages: LanguageItem[] = [
 
 export const projects: ProjectItem[] = [
   {
-    title: "Operations Dashboard",
-    description:
-      "A React-based internal dashboard for tracking support metrics and incident trends.",
-    link: "https://github.com",
+    title: "Insurance Management System",
+    company: "TCS BaNCS",
+    role: "UI Architect & Team Lead",
+    domain: "BFSI",
+    challenge: "Needed a scalable insurance platform for multi-region clients.",
+    solution:
+      "Architected a modular Angular–Spring Boot system with AI-driven automation and CI/CD integration.",
+    impact: "Reduced resource dependency by 50% and improved delivery speed.",
+    techStack: ["Angular", "Spring Boot", "RxJs", "NgRx", "GitLab"],
+    link: "https://linkedin.com/in/greymine",
   },
   {
-    title: "Cloud Automation Toolkit",
-    description:
-      "Python and Terraform scripts that streamline provisioning and policy updates.",
-    link: "https://github.com",
+    title: "Hospitality Solutions",
+    company: "Scandic Hotels AB",
+    role: "Systems Engineer",
+    domain: "Hospitality",
+    challenge:
+      "Complex business workflows needed streamlined digital management.",
+    solution:
+      "Collaborated with stakeholders to design tailored UI features and improve operational flow.",
+    impact: "Enhanced user experience and reduced manual processes.",
+    techStack: ["Angular", "TypeScript", "Spring Boot"],
+    link: "https://linkedin.com/in/greymine",
   },
   {
-    title: "Help Desk Portal",
-    description:
-      "A lightweight portal for ticket management, knowledge sharing, and reporting.",
-    link: "https://github.com",
+    title: "E-commerce Platform",
+    company: "Ivan Infotech",
+    role: "Software Developer",
+    domain: "Retail",
+    challenge: "Client required a high-performance, scalable online store.",
+    solution:
+      "Developed a robust frontend architecture and optimized UI/UX workflows for faster load times.",
+    impact: "Improved engagement and scalability across devices.",
+    techStack: ["Angular", "JavaScript", "MySQL"],
+    link: "https://linkedin.com/in/greymine",
+  },
+  {
+    title: "Banking & Finance Applications",
+    company: "SynerG Technology",
+    role: "Junior Software Engineer",
+    domain: "BFSI",
+    challenge:
+      "Needed secure, modular web applications for financial operations.",
+    solution:
+      "Built responsive Angular 13 apps using RxJs and NgRx with reusable components.",
+    impact: "Improved stability and maintainability.",
+    techStack: ["Angular 13", "RxJs", "NgRx"],
+    link: "https://linkedin.com/in/greymine",
   },
 ];
 
 export const footerLinks = [
-  { label: "Email", href: "mailto:arnab.dey@email.com" },
-  { label: "LinkedIn", href: "https://linkedin.com" },
-  { label: "GitHub", href: "https://github.com" },
+  { label: "Email", href: "mailto:dev.deyarnab@email.com" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/greymine/" },
+  { label: "GitHub", href: "https://github.com/greymine-hub/" },
 ];
 
 export const navItems = [

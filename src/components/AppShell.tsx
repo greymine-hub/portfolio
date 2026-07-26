@@ -92,19 +92,31 @@ export function AppShell({
 
       {children}
 
-      <footer className="footer reveal">
-        <p>© 2026 Arnab Dey. All rights reserved.</p>
-        <div className="footer-links">
-          {footerLinks.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              target="_blank"
-              rel="noreferrer"
-            >
-              {link.label}
-            </a>
-          ))}
+      <footer className="footer reveal" aria-label="Footer">
+        <p className="footer-tagline">
+          Frontend Architect | Scalable Systems | Intelligent Automation
+        </p>
+        <div className="footer-meta">
+          <div className="footer-links">
+            {footerLinks.map((link, index) => (
+              <div key={link.href} className="footer-link-item">
+                {index > 0 && (
+                  <span className="footer-link-separator" aria-hidden="true" />
+                )}
+                <a
+                  href={link.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="footer-link"
+                >
+                  {link.label}
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div className="footer-bottom">
+          <p className="footer-copy">© 2026 Arnab Dey. All rights reserved.</p>
         </div>
       </footer>
     </div>

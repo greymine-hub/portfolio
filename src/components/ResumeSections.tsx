@@ -149,14 +149,45 @@ export function ResumeSections({
           eyebrow="Projects"
           title="Selected work that demonstrates practical impact."
         />
-        <div className="project-grid">
-          {projects.map((project) => (
-            <article className="project-card" key={project.title}>
-              <h3>{project.title}</h3>
-              <p>{project.description}</p>
-              <a href={project.link} target="_blank" rel="noreferrer">
-                View Repo
-              </a>
+
+        <div className="projects-grid">
+          {projects.map((p) => (
+            <article key={p.title} className="project-card">
+              <header>
+                <span className={`domain-tag ${p.domain.toLowerCase()}`}>
+                  {p.domain}
+                </span>
+                <h3>{p.title}</h3>
+                <p className="role">
+                  {p.role} • {p.company}
+                </p>
+              </header>
+              <section>
+                <p className="challenge">
+                  <strong>Challenge:</strong> {p.challenge}
+                </p>
+                <p className="solution">
+                  <strong>Solution:</strong> {p.solution}
+                </p>
+                <p className="impact">
+                  <strong>Impact:</strong> {p.impact}
+                </p>
+              </section>
+              <footer>
+                <ul className="tech-stack">
+                  {p.techStack.map((tech) => (
+                    <li key={tech}>{tech}</li>
+                  ))}
+                </ul>
+                <a
+                  href={p.link}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="view-btn"
+                >
+                  View Case Study →
+                </a>
+              </footer>
             </article>
           ))}
         </div>

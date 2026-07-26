@@ -19,7 +19,14 @@ export type ExperienceItem = {
 
 export type ProjectItem = {
   title: string;
-  description: string;
+  role: string;
+  company: string;
+  domain: string;
+  challenge: string;
+  solution: string;
+  techStack: string[];
+  // description: string;
+  impact: string;
   link: string;
 };
 
